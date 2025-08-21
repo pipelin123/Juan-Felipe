@@ -1,0 +1,116 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3D3759;
+    background-image:url('https://www.melaniefazi.net/wp-content/uploads/2016/04/Life-is-strange-3.jpg'); 
+    background-size: cover;   
+    background-position: center;
+    background-attachment: fixed; 
+}
+
+.navbar {
+    background-color: #09010e;
+}
+
+.navbar-brand {
+    font-family: 'Lora', serif;
+    font-size: 48px;
+    font-weight: 700;
+    color: #f1f1f1;
+}
+
+.nav-link {
+    color: #f1f1f1 ;
+    font-size: 24px;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #67627e ;
+}
+
+h1 {
+    font-family: 'Lora', serif;
+    font-weight: 700;
+    color: #1E052E;
+}
+
+h2, h3 {
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+    color: #b5aeb9;
+}
+
+
+.card-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #b5aeb9;
+
+}
+
+p {
+    font-size: 24px;
+    font-weight: 200;
+    color: #ffffff;
+}
+
+.lead {
+    font-size: 30px;
+    font-weight: 200;
+    color: #ffffff;
+}
+
+.btn {
+    background-color: #67627e;
+    color: #ffffff;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-weight: 700;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #1E052E;
+    transition: background-color 0.3s ease;
+}
+
+.card {
+    background-color: #3b3042;
+    border: none;
+    border-radius: 5px;
+}
+
+.album {
+    background-color: rgba(59, 48, 66, 0.55);
+}
+
+#reseñas {
+  background-color: rgba(27, 22, 31, 0.55);
+}
+
+.blockquote-footer {
+    font-size: 24px;
+    font-weight: 200;
+    color: #ffffff;
+}
+
+#pre-orden {
+  background-color: rgba(59, 48, 66, 0.55);
+  color: #b5aeb9;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #6a4c93;
+  border-radius: 25px;
+}
+
+footer.py-4 {
+    background-color: #09010e; 
+}
